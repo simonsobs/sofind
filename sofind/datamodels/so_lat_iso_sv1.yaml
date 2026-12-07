@@ -1,8 +1,11 @@
 qids_config: so_lat_qids.yaml  
 
 maps: 
+  v20261013_tree_jon_plain_srcfree_filt: so_lat_iso_deep56_v20261013_tree_jon_plain_srcfree_filt.yaml
+  v20261013_tree_jon_plain_srcfree: so_lat_iso_deep56_v20261013_tree_jon_plain_srcfree.yaml
   v20260923_ch_sym_oldjit: so_lat_iso_deep56_v20260923_ch_sym_oldjit.yaml
-  v20260714_skn_newpt_no_srcfree: so_lat_iso_deep56_v20260714_skn_newpt_no_srcfree.yaml
+  v20260714_skn_newpt_srcfree_filt: so_lat_iso_deep56_v20260714_skn_newpt_srcfree_filt.yaml
+  v20260714_skn_newpt_srcfree: so_lat_iso_deep56_v20260714_skn_newpt_srcfree.yaml
   v20260323_for_f2f: so_lat_iso_deep56_v20260323_for_f2f.yaml
   v20260201_skn_50cg: so_lat_iso_deep56_v20260201_skn_50cg.yaml
   v20260201_skn_50cg_el_split: so_lat_iso_deep56_v20260201_skn_50cg_el_split.yaml
@@ -14,8 +17,10 @@ masks:
   mnms_masks_lat_iso: mnms_masks_lat_iso.yaml
 
 noise_models:
+  v20261013_tree_jon_plain: so_lat_iso_deep56_v20261013_tree_jon_plain.yaml
+  v20261013_tree_jon_pickup: so_lat_iso_deep56_v20261013_tree_jon_pickup.yaml
   v20260923_ch_sym_oldjit: so_lat_iso_deep56_v20260923_ch_sym_oldjit.yaml
-  v20260714_skn_newpt_no_srcfree: so_lat_iso_deep56_v20260714_skn_newpt_no_srcfree.yaml
+  v20260714_skn_newpt: so_lat_iso_deep56_v20260714_skn_newpt.yaml
   v20260323_for_f2f: so_lat_iso_deep56_v20260323_for_f2f.yaml
   v20260201_skn_50cg: so_lat_iso_deep56_v20260201_skn_50cg.yaml
   v20260201_skn_50cg_el_split: so_lat_iso_deep56_v20260201_skn_50cg_el_split.yaml
